@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Visitante - IMW Itaúna</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .checkbox-card input:checked + div {
+            border-color: #1d4ed8;
+            background-color: #eff6ff;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl overflow-hidden">
+        <div class="bg-blue-700 p-8 text-white text-center">
+            <h1 class="text-2xl font-bold uppercase tracking-widest">Igreja Metodista Wesleyana</h1>
+            <p class="text-blue-100 text-lg font-medium mt-1">Itaúna - Ficha de Visitante</p>
+        </div>
+
+        <form id="visitanteForm" class="p-8 space-y-8">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-semibold text-gray-700">Nome Completo</label>
+                    <input type="text" name="nome" required class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none transition">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">Idade</label>
+                    <input type="number" name="idade" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-700">Celular (WhatsApp)</label>
+                    <input type="tel" name="celular" id="celular" placeholder="(00) 00000-0000" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-semibold text-gray-700">Bairro</label>
+                    <input type="text" name="bairro" class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+
+                <div class="md:col-span-2">
+                    <label class="block text-sm font-semibold text-gray-700">Data da Visita</label>
+                    <input type="date" name="data_visita" id="data_visita" required class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <h2 class="text-lg font-bold text-gray-800 border-b pb-2">Como podemos te ajudar?</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Bem com Deus/Igreja" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">1. Estou bem com Deus e com a minha igreja</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Desejo Reconciliar" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">5. Desejo me reconciliar hoje com Deus</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Afastado" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">2. Estou afastado(a) do Senhor</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Procura Igreja" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">6. Procuro uma igreja para congregar</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Aceitar Jesus" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">3. Quero aceitar a Jesus Cristo hoje</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Conhecer Melhor" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">7. Gostaria de conhecer melhor esta igreja</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Não Evangélico" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">4. Não sou evangélico(a)</span>
+                        </div>
+                    </label>
+
+                    <label class="checkbox-card cursor-pointer">
+                        <input type="checkbox" name="opcoes" value="Evangélico com Ajuda" class="hidden">
+                        <div class="p-4 border rounded-xl hover:border-blue-300 transition flex items-center h-full">
+                            <span class="text-sm text-gray-700">8. Sou evangélico e preciso de ajuda</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn" class="w-full bg-blue-700 text-white font-bold py-4 rounded-xl hover:bg-blue-800 transition shadow-lg active:scale-[0.98]">
+                Enviar Informações
+            </button>
+        </form>
+    </div>
+
+    <script>
+        // LINK DA SUA NOVA IMPLANTAÇÃO
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx4efeWumTLtaLrYGCocJYQFxAPL3PVi87a9n0w9ZDsxbD4AxcaSE0CHdMRIEMiDMTw/exec";
+
+        // Configura a data de hoje automaticamente
+        document.addEventListener('DOMContentLoaded', () => {
+            const hoje = new Date().toISOString().split('T')[0];
+            document.getElementById('data_visita').value = hoje;
+        });
+
+        // Máscara para celular
+        const inputCelular = document.getElementById('celular');
+        inputCelular.addEventListener('input', (e) => {
+            let val = e.target.value.replace(/\D/g, '');
+            if (val.length > 11) val = val.slice(0, 11);
+            let x = val.match(/(\d{0,2})(\d{0,5})(\d{0,4})/);
+            e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
+        });
+
+        // Envio do Formulário
+        document.getElementById('visitanteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submitBtn');
+            btn.disabled = true;
+            btn.innerText = "Registrando visita...";
+
+            const formData = new FormData(this);
+            
+            // Coletar checkboxes selecionados
+            let opcoesSelecionadas = [];
+            document.querySelectorAll('input[name="opcoes"]:checked').forEach((checkbox) => {
+                opcoesSelecionadas.push(checkbox.value);
+            });
+
+            // Organizar dados para o Google Script
+            const data = {
+                data_visita: formData.get('data_visita'),
+                nome: formData.get('nome'),
+                idade: formData.get('idade'),
+                bairro: formData.get('bairro'),
+                celular: formData.get('celular'),
+                opcoes: opcoesSelecionadas.join(", ")
+            };
+
+            const queryString = new URLSearchParams(data).toString();
+
+            // Envio
+            fetch(SCRIPT_URL + "?" + queryString, { 
+                method: 'POST',
+                mode: 'no-cors' 
+            })
+            .then(() => {
+                alert('Deus abençoe! Sua ficha foi enviada com sucesso.');
+                this.reset();
+                document.getElementById('data_visita').value = new Date().toISOString().split('T')[0];
+            })
+            .catch(err => {
+                alert('Erro ao enviar. Tente novamente mais tarde.');
+                console.error('Erro:', err);
+            })
+            .finally(() => {
+                btn.disabled = false;
+                btn.innerText = "Enviar Informações";
+            });
+        });
+    </script>
+</body>
+</html>
